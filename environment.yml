@@ -11,4 +11,6 @@ dependencies:
   - scikit-learn
   - kneed
   - scipy
+  - requests
+  - python-dotenv
 prefix: ./envs
